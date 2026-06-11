@@ -1,0 +1,212 @@
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:Arial;
+
+}
+
+body{
+
+background:#08121d;
+
+color:white;
+
+}
+body{
+    background:#08121d;
+    color:white;
+    padding-top:80px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 100px;
+    background:#111;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+}
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+gap:30px;
+
+}
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+}
+
+#home{
+
+display:flex;
+
+justify-content:space-around;
+
+align-items:center;
+
+height:90vh;
+
+}
+
+.left{
+
+width:45%;
+
+}
+
+.left h2{
+
+font-size:55px;
+
+color:cyan;
+
+}
+
+.left button{
+
+margin-top:20px;
+
+padding:12px 25px;
+
+border:none;
+
+background:cyan;
+
+cursor:pointer;
+
+font-size:18px;
+
+}
+
+.right img{
+
+width:350px;
+
+border-radius:50%;
+
+border:6px solid cyan;
+
+}
+
+section{
+
+padding:80px 100px;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:20px;
+
+margin-top:30px;
+
+}
+
+.cards div{
+
+background:#162534;
+
+padding:20px;
+
+text-align:center;
+
+border-radius:10px;
+
+transition:.4s;
+
+}
+
+.cards div:hover{
+
+transform:scale(1.08);
+
+}
+
+.project{
+
+background:#162534;
+
+padding:30px;
+
+margin-top:30px;
+
+border-radius:10px;
+
+}
+
+footer{
+
+padding:20px;
+
+text-align:center;
+
+background:#111;
+
+}
+
+/* About Section */
+
+#about {
+    padding: 80px 100px;
+}
+
+#about h1 {
+    margin-bottom: 25px;
+    font-size: 36px;
+}
+
+.about-text {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+    max-width: 800px;
+    margin-top: 20px;
+}
+
+/* Project Section */
+
+.project {
+    background: #162534;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project h2 {
+    margin-bottom: 15px;
+    color: cyan;
+}
+
+.project p {
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 255, 255, 0.2);
+}
